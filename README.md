@@ -10,7 +10,7 @@ Compare video enhancement and sound-generation workflows through Muapi’s unifi
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — curated open generative-AI tools.
 - [Muapi ComfyUI](https://github.com/SamurAIGPT/muapi-comfyui) — visual media workflows.
 - [Muapi CLI](https://github.com/SamurAIGPT/muapi-cli) — command-line access to Muapi models.
-- [Generative Media Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) — reusable production workflows.
+- [Generative Media Skills](https://github.com/SamurAIGPT/muapi-skills) — reusable production workflows.
 
 ## What this repository covers
 
