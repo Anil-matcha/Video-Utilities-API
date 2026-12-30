@@ -6,6 +6,7 @@ Compare video enhancement and sound-generation workflows through Muapi’s unifi
 
 ## Related Projects
 
+- [Video Utilities API on Hugging Face](https://huggingface.co/Muapi/Video-Utilities-API)
 - [Awesome AI Video Models](https://github.com/Anil-matcha/awesome-ai-video-models) — video-model discovery and comparisons.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — curated open generative-AI tools.
 - [Muapi ComfyUI](https://github.com/SamurAIGPT/muapi-comfyui) — visual media workflows.
